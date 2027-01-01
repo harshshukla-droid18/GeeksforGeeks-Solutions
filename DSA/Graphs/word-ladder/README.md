@@ -1,0 +1,9 @@
+# Shortest Transformation Length in a Word List
+
+- Platform: GeeksforGeeks
+- Difficulty: Hard
+- Category: DSA / Graphs
+- Topic tags: `Graph`, `BFS`
+- Problem: https://www.geeksforgeeks.org/problems/word-ladder/1
+
+Imported by CodeSync. Original accepted source is stored in solution.java.
